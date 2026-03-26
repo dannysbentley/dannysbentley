@@ -2,7 +2,7 @@
 
 **AEC Technology — BIM systems, AI integration, automation workflows.**
 
-I'm an architect and technologist at [dwp | Design World Partnership](https://www.dwp.com) in Bangkok, building structured systems where AI meets real architectural practice.
+I'm a BIM Manager and AI Specialist at [dwp] (https://www.dwp.com) in Bangkok, building structured systems where AI meets real architectural practice.
 
 This is a working lab — not a portfolio of concepts. Everything here connects to real BIM workflows, real project data, and real standards.
 
